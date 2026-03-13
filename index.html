@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloodLink - Blood Donation Network</title>
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fa-solid fa-droplet"></i>BloodLink
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="find-donor.html">Find Donor</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="emergency.html">Emergency Request</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <a class="btn btn-primary-custom" href="register.html">Be a Donor</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container position-relative z-1">
+      <div class="row align-items-center justify-content-center">
+        <div class="col-lg-8 text-center text-lg-center">
+          <h1 class="hero-title">Donate Blood, <span>Save Lives</span></h1>
+          <p class="hero-subtitle">Every drop counts. Join our network of heroes and help those in need of emergency blood donations. Your small effort can make a huge difference.</p>
+          <div class="d-flex gap-3 justify-content-center mt-4">
+            <a href="register.html" class="btn btn-primary-custom btn-lg"><i class="fa-solid fa-heart-pulse me-2"></i>Become a Donor</a>
+            <a href="find-donor.html" class="btn btn-outline-custom btn-lg"><i class="fa-solid fa-magnifying-glass me-2"></i>Find Blood</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <div class="container position-relative z-2">
+    <div class="stats-section">
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 text-center py-4">
+          <div class="stat-icon mb-3"><i class="fa-solid fa-server fs-1"></i></div>
+          <h4 class="stat-label fs-4 mb-2 text-white">Statistics will load from server</h4>
+          <p class="text-white opacity-75 mx-auto mb-0" style="max-width: 500px; text-transform: none; font-weight: 400; letter-spacing: 0;">Data including total donors, lives saved, and emergency requests will be dynamically loaded via API.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blood Donation Awareness Section -->
+  <div class="awareness-section py-5 mt-5 bg-white mb-5">
+    <div class="container py-4 awareness-container">
+      
+      <!-- Left Side: Image/Illustration -->
+      <div class="awareness-image">
+        <img src="images/blood-donation-center.png" alt="Blood Donation Awareness">
+      </div>
+      
+      <!-- Right Side: Content -->
+      <div class="awareness-content card border-0 rounded-4 p-4 p-md-5 bg-light shadow-sm" style="border: 1px solid rgba(0,0,0,0.05);">
+        <h3 class="fw-bold section-title text-start mb-4" style="margin-bottom: 25px;">Blood Donation Awareness</h3>
+        <p class="text-muted mb-4 fs-6 text-start">
+          Before donating blood, it is important to maintain a healthy lifestyle. Avoid alcohol for at least 24 hours before donation, drink enough water, eat a healthy meal, and get proper rest. These precautions ensure safe blood donation and help protect both the donor and the recipient.
+        </p>
+        <ul class="list-unstyled mb-0 text-start">
+          <li class="d-flex align-items-center mb-3">
+            <div class="bg-danger bg-opacity-10 text-danger rounded-circle d-flex justify-content-center align-items-center me-3 shadow-sm transition feature-icon-sm" style="width: 50px; height: 50px; min-width: 50px; font-size: 1.25rem;">
+              <i class="fa-solid fa-wine-glass-empty"></i>
+            </div>
+            <span class="fw-semibold text-dark">Do not drink alcohol before donating blood</span>
+          </li>
+          <li class="d-flex align-items-center mb-3">
+            <div class="bg-danger bg-opacity-10 text-danger rounded-circle d-flex justify-content-center align-items-center me-3 shadow-sm transition feature-icon-sm" style="width: 50px; height: 50px; min-width: 50px; font-size: 1.25rem;">
+              <i class="fa-solid fa-glass-water"></i>
+            </div>
+            <span class="fw-semibold text-dark">Drink plenty of water before donation</span>
+          </li>
+          <li class="d-flex align-items-center mb-3">
+            <div class="bg-danger bg-opacity-10 text-danger rounded-circle d-flex justify-content-center align-items-center me-3 shadow-sm transition feature-icon-sm" style="width: 50px; height: 50px; min-width: 50px; font-size: 1.25rem;">
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+            <span class="fw-semibold text-dark">Eat healthy food before donating</span>
+          </li>
+          <li class="d-flex align-items-center">
+            <div class="bg-danger bg-opacity-10 text-danger rounded-circle d-flex justify-content-center align-items-center me-3 shadow-sm transition feature-icon-sm" style="width: 50px; height: 50px; min-width: 50px; font-size: 1.25rem;">
+              <i class="fa-solid fa-bed"></i>
+            </div>
+            <span class="fw-semibold text-dark">Get proper sleep before donation</span>
+          </li>
+        </ul>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- Floating Emergency Button -->
+  <a href="emergency.html" class="floating-btn" title="Emergency Request" data-bs-toggle="tooltip" data-bs-placement="left">
+    <i class="fa-solid fa-truck-medical"></i>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fa-solid fa-droplet text-danger fs-3 me-2"></i>
+            <h4 class="mb-0 fw-bold text-white">BloodLink</h4>
+          </div>
+          <p class="text-muted pe-4">A fast and reliable network to connect blood donors with those in need during emergencies.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="find-donor.html">Find Donor</a></li>
+            <li><a href="register.html">Be a Donor</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Services</h5>
+          <ul class="footer-links">
+            <li><a href="emergency.html">Emergency Request</a></li>
+            <li><a href="#">Health Tips</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Contact Us</h5>
+          <ul class="list-unstyled text-muted">
+            <li class="mb-2"><i class="fa-solid fa-location-dot me-2 text-danger"></i> 123 Health Ave, Medical City</li>
+            <li class="mb-2"><i class="fa-solid fa-envelope me-2 text-danger"></i> support@bloodlink.tech</li>
+            <li class="mb-2"><i class="fa-solid fa-phone me-2 text-danger"></i> +1 (800) 123-HELP</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 BloodLink. Built for Hackathon Project.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+  
+  <!-- Initialize Tooltips -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+      var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+      })
+    });
+  </script>
+</body>
+</html>
